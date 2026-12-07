@@ -10,7 +10,7 @@ useful with today's cards and workflows.
 ## Releases
 | Release | What it does | Status |
 |---|---|---|
-| [SD card fix (HSFIX)](releases/sdfix/) | Newer SDXC cards are recognised and record RAW. | Tested on hardware |
+| [SD card fix (HSFIX)](releases/sdfix/) | Newer SDXC cards are recognised and record RAW. | Tested on hardware ([cards](releases/sdfix/#tested-cards)) |
 
 Each release is one firmware file (`.bin`), built on Blackmagic's stock 2.1 firmware from Camera Setup 2.8.1.
 Only one release can be on the camera at a time. Later releases will say whether they include earlier fixes.

@@ -20,6 +20,13 @@ On stock firmware many newer SDXC cards are not recognised, or start a RAW recor
 
 Colour science, menus and codecs are exactly as Blackmagic shipped them.
 
-## Tested
-RAW (CinemaDNG + audio) and ProRes record on a SanDisk Extreme 150 MB/s, a Lexar and a third card, all of which
-failed on stock firmware. Cards that already worked still work.
+## Tested cards
+| Card | Result on this fix |
+|---|---|
+| SanDisk Extreme 64GB 150MB/s (U3 V30) | RAW + ProRes record. Failed RAW on stock. |
+| Lexar Professional SILVER PRO 128GB (280/120MB/s, V60) | RAW + ProRes record. Failed RAW on stock. |
+| SanDisk Extreme PRO 64GB microSD, in a SanDisk SD adapter | RAW + ProRes record. |
+| SanDisk Extreme PRO 64GB 95MB/s (U3 V30) | RAW + ProRes record (also worked on stock). |
+| SanDisk Extreme 64GB 45MB/s (U1 C10) | Starts RAW but drops frames: too slow for RAW. |
+
+RAW means CinemaDNG + audio. Tried another card? Open an issue with the exact name printed on it and the result.
