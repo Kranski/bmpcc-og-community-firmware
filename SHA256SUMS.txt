@@ -1,0 +1,2 @@
+41c3610ecd5d4cf60c5b28d2cd8a7ddcd7ae11734f8cbebb96eed434313e9206  releases/sdfix/bd73_281_HSFIX.bin
+74b730f847ac55b742fe59b041bef55514559a10a63eef53b4795e2f9ab2a235  tools/patch_camerasetup.py
