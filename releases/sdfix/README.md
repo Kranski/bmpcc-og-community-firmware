@@ -30,3 +30,23 @@ Colour science, menus and codecs are exactly as Blackmagic shipped them.
 | SanDisk Extreme 64GB 45MB/s (U1 C10) | Starts RAW but drops frames: too slow for RAW. |
 
 RAW means CinemaDNG + audio. Tried another card? Open an issue with the exact name printed on it and the result.
+
+## How fast does a card need to be?
+The fix lets a card be recognised and written to; it can't make a slow card fast. RAW frames on this camera are
+about 2.0-2.1 MB each (lossless CinemaDNG, measured from real clips), so RAW needs roughly:
+
+| Recording | Data rate | Minimum sustained write (with headroom) |
+|---|---|---|
+| RAW 23.98 / 24 / 25p | ~50-53 MB/s | **60 MB/s** |
+| RAW 29.97 / 30p | ~62-63 MB/s | **75 MB/s** |
+| ProRes HQ 1080p30 | ~28 MB/s | 35 MB/s |
+
+Very detailed scenes compress less, so leave headroom. The speed on the label is usually the **read** speed;
+write speed is often much lower (the "45MB/s" card above can't keep up with RAW).
+
+**Check your card with CrystalDiskMark** (free, Windows):
+1. Use a fast USB 3 card reader (a slow reader will under-report the card), and format the card first.
+2. In CrystalDiskMark pick the card's drive letter and set the test size to **8 GiB** (a small test can fit in
+   the card's cache and look faster than it really is).
+3. Run **SEQ1M Q1T1** (the camera writes one stream at a time). Read the **Write** figure.
+4. Compare it with the table above. If it's below the minimum, use the card for ProRes, not RAW.
