@@ -1,4 +1,7 @@
-# How to flash a release
+# Older route: Camera Setup 2.8.1 (Windows)
+
+The main way to flash is now Camera Setup 10.4 with the flasher in `flasher/` (see the main README).
+This older route still works on Windows if you'd rather use 2.8.1.
 
 Original Blackmagic Pocket Cinema Camera only (2013 model, USB ID bd73). Windows PC.
 One flash takes about 10 minutes. **At your own risk; see the disclaimer in the main README.**
@@ -15,7 +18,7 @@ It installs to `C:\Program Files (x86)\Blackmagic Design\Blackmagic Camera Setup
 Windows asks for admin permission when you change files in that folder.
 
 ## 2. Patch the updater
-1. Open a Command Prompt in the repository's `tools` folder and run:
+1. Open a Command Prompt in the repository's `legacy-2.8.1` folder and run:
    ```
    python patch_camerasetup.py
    ```
@@ -30,7 +33,7 @@ up to date and won't flash.
 ## 3. Swap in the release firmware
 In the install folder:
 1. Rename the existing `data-bd73.bin` to `data-bd73.stock.bin` (your way back to stock).
-2. Copy the release's `.bin` (for example `releases\sdfix\bd73_281_HSFIX.bin`) into the folder and rename it to `data-bd73.bin`.
+2. Copy the release's `.bin` (for example `releases\quick2\bd73_281_QUICK2.bin`) into the folder and rename it to `data-bd73.bin`.
 
 The updater only loads the file named exactly `data-bd73.bin`.
 
