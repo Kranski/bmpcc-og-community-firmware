@@ -9,8 +9,9 @@ Each folder has the firmware ([QUICK2](../releases/quick2/)) and a README with t
 | **Windows** | `Install.bat` (no Python needed) | [windows/README.txt](windows/README.txt) |
 | **Mac** (Apple Silicon or Intel) | `patch_camerasetup_mac.sh` in Terminal | [mac/README.txt](mac/README.txt) |
 
-To download: green **Code** button on the repo's front page > **Download ZIP**, extract it, then open
-`flasher/windows` or `flasher/mac`.
+To download: get `BMPCC_OG_Windows_Flasher.zip` or `BMPCC_OG_Mac_Flasher.zip` from the
+[latest release](https://github.com/Kranski/bmpcc-og-community-firmware/releases/latest). They hold the same
+files as the folders here.
 
 In short: install Camera Setup 10.4 from Blackmagic, run the installer here, open Camera Setup,
 click **Update Now**, and wait about 10 minutes for **"Update Complete!"**.
