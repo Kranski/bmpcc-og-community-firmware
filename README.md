@@ -15,6 +15,9 @@ useful with today's cards and workflows.
 Each release is one firmware file (`.bin`), built on Blackmagic's stock 2.1 firmware from Camera Setup 2.8.1.
 Only one release can be on the camera at a time. Later releases will say whether they include earlier fixes.
 
+## Shout me a coffee
+If this has kept your OG Pocket shooting, you can [shout me a coffee](https://www.paypal.com/donate/?hosted_button_id=U8KLZVVYMHBZE) and I'll keep at it. No pressure, it's free either way.
+
 ## How to install
 Follow [docs/FLASHING.md](docs/FLASHING.md). In short: install Camera Setup 2.8.1 from Blackmagic, patch
 its updater with [tools/patch_camerasetup.py](tools/patch_camerasetup.py), swap in the release's `.bin` as
@@ -41,7 +44,8 @@ Flash that to return to stock. Reinstalling Camera Setup 2.8.1 also restores it.
 - **The firmware is Blackmagic Design's work.** All rights in the original firmware and Camera Setup software
   belong to Blackmagic Design. This project does not claim it as its own. The only contributions here are the
   small changes each release lists, the patch script and the documentation.
-- **Free and non-commercial.** Nothing here is sold, and nobody may charge for it. It exists only to keep an
+- **Free and non-commercial.** Nothing here is sold, and nobody may charge for it. Donations are optional and
+  don't buy anything. It exists only to keep an
   old, discontinued camera working.
 - **No warranty. Use at your own risk.** Everything is provided "as is", without warranty of any kind. Flashing
   unofficial firmware may void any remaining warranty and can leave the camera unusable. The authors are not
