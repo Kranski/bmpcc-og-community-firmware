@@ -9,8 +9,8 @@ Each folder has the firmware ([QUICK2](../releases/quick2/)) and a README with t
 | **Windows** | `Install.bat` (no Python needed) | [windows/README.txt](windows/README.txt) |
 | **Mac** (Apple Silicon or Intel) | `patch_camerasetup_mac.sh` in Terminal | [mac/README.txt](mac/README.txt) |
 
-Easiest download: grab the zip for your system from the [latest release](../../../releases/latest),
-or use the green **Code** button > **Download ZIP** and use the `flasher` folder.
+To download: green **Code** button on the repo's front page > **Download ZIP**, extract it, then open
+`flasher/windows` or `flasher/mac`.
 
 In short: install Camera Setup 10.4 from Blackmagic, run the installer here, open Camera Setup,
 click **Update Now**, and wait about 10 minutes for **"Update Complete!"**.

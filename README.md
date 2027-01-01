@@ -20,9 +20,10 @@ camera at a time. QUICK2 includes the SD card fix, so most people want QUICK2.
 If this has kept your OG Pocket shooting, you can [shout me a coffee](https://www.paypal.com/donate/?hosted_button_id=U8KLZVVYMHBZE) and I'll keep at it. No pressure, it's free either way.
 
 ## How to install
-Install **Camera Setup 10.4** from Blackmagic as normal, then use the [flasher](flasher/) for your system:
-- **Windows**: download the Windows zip from the [latest release](../../releases/latest), run `Install.bat`, open Camera Setup, click **Update Now**.
-- **Mac** (Apple Silicon or Intel): download the Mac zip, run the script in Terminal, open "Blackmagic Camera Setup (Pocket OG)", click **Update Now**.
+Install **Camera Setup 10.4** from Blackmagic as normal. Then grab this repo (green **Code** button >
+**Download ZIP**, then extract it) and use the [flasher](flasher/) folder for your system:
+- **Windows**: in `flasher\windows`, run `Install.bat`, open Camera Setup, click **Update Now**.
+- **Mac** (Apple Silicon or Intel): run `flasher/mac/patch_camerasetup_mac.sh` in Terminal, open "Blackmagic Camera Setup (Pocket OG)", click **Update Now**.
 
 A flash takes about 10 minutes and ends with **"Update Complete!"**. Full steps are in each folder's README.
 
