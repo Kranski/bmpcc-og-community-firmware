@@ -10,11 +10,11 @@ useful with today's cards and workflows.
 ## Releases
 | Release | What it does | Status |
 |---|---|---|
-| [QUICK2](releases/quick2/) | SD card fix, menus on HDMI, quick access buttons (ISO, shutter, WB), deeper zoom, clock fix | Tested on hardware |
+| [QUICK4](releases/quick4/) | SD card fix, menus on HDMI, quick access buttons (ISO, shutter, WB), deeper zoom, clock fix | Tested on hardware |
 | [SD card fix (HSFIX)](releases/sdfix/) | Just the SD card fix: newer SDXC cards are recognised and record RAW | Tested on hardware ([cards](releases/sdfix/#tested-cards)) |
 
 Each release is one firmware file (`.bin`), built on Blackmagic's stock 2.1 firmware. Only one can be on the
-camera at a time. QUICK2 includes the SD card fix, so most people want QUICK2.
+camera at a time. QUICK4 includes the SD card fix, so most people want QUICK4.
 
 ## Shout me a coffee
 If this has kept your OG Pocket shooting, you can [shout me a coffee](https://www.paypal.com/donate/?hosted_button_id=U8KLZVVYMHBZE) and I'll keep at it. No pressure, it's free either way.
@@ -40,7 +40,7 @@ Blackmagic's original Pocket firmware back. `Undo patch.bat` / `... restore` put
 | File | sha256 |
 |---|---|
 | Blackmagic's Pocket firmware (`data-bd73.bin`, same in 2.8.1 and 10.4) | `652f9da909706cace1ca24b4eb14b7ce4504c2cabce5999ebc54ffc6dc7f162c` |
-| QUICK2 | `a9242f582ba8e84bd47f094d133ad18f38cf553d89a35c4b3e43a4e42e7447aa` |
+| QUICK4 | `ec8c79431ff834a410ee93d426d6be1d97f4fa68fa339609e9bac9bfe76dd1b3` |
 | SD card fix (HSFIX) | `41c3610ecd5d4cf60c5b28d2cd8a7ddcd7ae11734f8cbebb96eed434313e9206` |
 
 ## Disclaimer

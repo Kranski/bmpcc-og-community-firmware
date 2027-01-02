@@ -8,9 +8,9 @@ Tested on macOS 26 Tahoe (Apple Silicon): flash ends with "Update Complete!" and
 
 What's in here
 - patch_camerasetup_mac.sh   puts everything in place (and can undo it)
-- bd73_281_QUICK2.bin        the firmware: newer SD cards work, menu on HDMI, quick-access buttons,
+- bd73_281_QUICK4.bin        the firmware: newer SD cards work, menu on HDMI, quick-access buttons,
                              deeper zoom, clock fix
-  sha256 a9242f582ba8e84bd47f094d133ad18f38cf553d89a35c4b3e43a4e42e7447aa
+  sha256 ec8c79431ff834a410ee93d426d6be1d97f4fa68fa339609e9bac9bfe76dd1b3
 
 Before you start
 - Camera Setup 10.4 for Mac installed from Blackmagic's site (Apple Silicon or Intel both fine).
@@ -21,10 +21,10 @@ Install
 1. Unzip this folder somewhere, e.g. your Downloads.
 2. Open Terminal, type   bash   and a space, drag patch_camerasetup_mac.sh into the window,
    then type   install   and press Return. It looks like:
-       bash /Users/you/Downloads/BMPCC_OG_Mac_Flasher/patch_camerasetup_mac.sh install
+       bash /Users/you/Downloads/BMPCC_OG_Mac_Flasher_v2.2/patch_camerasetup_mac.sh install
 3. Enter your Mac password when asked (nothing shows while you type, that's normal).
 4. It should finish with:
-       Done. Firmware in place: a9242f58...
+       Done. Firmware in place: community firmware v2.2 (QUICK4)
    If it says "Refusing" or "Patch check failed", stop there. Nothing's been flashed.
    If macOS says Terminal was blocked from changing apps, allow Terminal in
    System Settings > Privacy & Security > App Management, then run step 2 again.

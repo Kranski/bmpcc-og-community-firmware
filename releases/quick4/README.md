@@ -1,11 +1,11 @@
-# QUICK2
+# QUICK4 (v2.2)
 
 Everything so far in one firmware file. Flash it with the [flasher](../../flasher/) for Camera Setup 10.4.
 
 | | |
 |---|---|
-| File | `bd73_281_QUICK2.bin` |
-| sha256 | `a9242f582ba8e84bd47f094d133ad18f38cf553d89a35c4b3e43a4e42e7447aa` |
+| File | `bd73_281_QUICK4.bin` |
+| sha256 | `ec8c79431ff834a410ee93d426d6be1d97f4fa68fa339609e9bac9bfe76dd1b3` |
 | Based on | Blackmagic's Pocket firmware 2.1 (the one in Camera Setup 2.8.1 to 10.4) |
 | Status | Tested on hardware |
 
@@ -28,8 +28,9 @@ Everything so far in one firmware file. Flash it with the [flasher](../../flashe
 
   The selected setting gets orange bars on the LCD (and a white frame on HDMI if HDMI overlays are on).
   In playback and in the menus the buttons work as normal.
-- **Deeper zoom**: 2x on top of the stock 1:1 zoom, centred, on the LCD.
+- **Deeper zoom**: about 4.8x on the LCD, centred. The stock zoom is about 2.4x. Works in RAW and ProRes, live and
+  in playback (in v2.0 it only worked in live ProRes).
 - **Clock**: if the camera's clock has reset (year shows 2000), it starts from the firmware's build date
-  (1 Jan 2027) instead. You'll still want to set the real time in the menu.
+  (2 Jan 2027) instead. You'll still want to set the real time in the menu.
 
 Colour science, codecs and recording are exactly as Blackmagic shipped them.

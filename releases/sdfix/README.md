@@ -1,6 +1,6 @@
 # SD card fix (HSFIX)
 
-Lets the Pocket OG record RAW on newer SD cards. [QUICK2](../quick2/) includes this fix plus more, so most people want that instead.
+Lets the Pocket OG record RAW on newer SD cards. [QUICK4](../quick4/) includes this fix plus more, so most people want that instead.
 This file only has the SD fix, if that's all you want. Flash it with the [flasher](../../flasher/) (see "Flashing a different release").
 
 | | |

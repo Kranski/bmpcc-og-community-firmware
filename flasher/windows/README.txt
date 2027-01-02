@@ -6,13 +6,13 @@ Pocket Cinema Camera (2013, the "Pocket OG"). Don't use it on any other camera.
 No Python or anything else needed, just Camera Setup 10.4.
 
 What's in here
-- Install.bat              patches Camera Setup and puts QUICK2 in place
+- Install.bat              patches Camera Setup and puts QUICK4 in place
 - Go back to stock.bat     same patch, but with Blackmagic's original Pocket firmware
 - Undo patch.bat           puts Blackmagic's Camera Setup files back
 - patch_camerasetup_win.ps1  the script the .bat files run
-- bd73_281_QUICK2.bin      the firmware: newer SD cards work, menu on HDMI, quick-access buttons,
+- bd73_281_QUICK4.bin      the firmware: newer SD cards work, menu on HDMI, quick-access buttons,
                            deeper zoom, clock fix
-  sha256 a9242f582ba8e84bd47f094d133ad18f38cf553d89a35c4b3e43a4e42e7447aa
+  sha256 ec8c79431ff834a410ee93d426d6be1d97f4fa68fa339609e9bac9bfe76dd1b3
 
 Before you start
 - Camera Setup 10.4 installed from Blackmagic's site, and closed.
@@ -24,7 +24,7 @@ Install
    If Windows warns about the file, click Run (or More info > Run anyway).
 3. It should finish with:
        Plug-in patched (sha256 a3ba6ec6...)
-       Firmware in place (sha256 a9242f58...)
+       Firmware in place: community firmware v2.2 (QUICK4) (sha256 ec8c7943...)
    Anything in red means nothing was changed. Read the message (usually "close Camera Setup").
 
 Flash
