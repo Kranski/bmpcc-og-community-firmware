@@ -33,7 +33,7 @@ up to date and won't flash.
 ## 3. Swap in the release firmware
 In the install folder:
 1. Rename the existing `data-bd73.bin` to `data-bd73.stock.bin` (your way back to stock).
-2. Copy the release's `.bin` (for example `releases\quick2\bd73_281_QUICK2.bin`) into the folder and rename it to `data-bd73.bin`.
+2. Copy the release's `.bin` (for example `releases\quick4\bd73_281_QUICK4.bin`) into the folder and rename it to `data-bd73.bin`.
 
 The updater only loads the file named exactly `data-bd73.bin`.
 
